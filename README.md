@@ -2,7 +2,7 @@
 
 Application web personnelle pour organiser et suivre mes candidatures. Le projet centralise les offres dans un Kanban, conserve l'historique des actions, aide a preparer les relances et pose une base pour adapter un CV et une lettre de motivation a chaque offre.
 
-> Depot vitrine: ce repository presente le projet sans secrets, donnees personnelles, variables d'environnement ni acces MongoDB.
+> Depot vitrine: ce repository presente le projet sans donnees sensibles.
 
 ## Description courte
 
@@ -22,7 +22,7 @@ Vue principale avec le Kanban, la Wishlist, les statistiques et le suivi des rel
 
 ### Documents - preview CV
 
-Edition du draft JSON du CV avec preview visuelle inspiree de la direction artistique des documents existants.
+Edition du draft JSON du CV avec preview visuelle.
 
 ![Documents CV preview](assets/documents-cv-preview.png)
 
