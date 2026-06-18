@@ -12,6 +12,26 @@ Application web de suivi de candidatures developpee avec React, TypeScript, Fast
 
 Le projet repond a un besoin concret: garder une vue claire sur les candidatures en cours, ne pas perdre le fil des relances, et preparer progressivement un workflow plus avance ou un agent pourra analyser une offre puis proposer un CV et une lettre adaptes.
 
+## Screenshots
+
+### Dashboard
+
+Vue principale avec le Kanban, la Wishlist, les statistiques et le suivi des relances.
+
+![Dashboard](assets/dashboard.png)
+
+### Documents - preview CV
+
+Edition du draft JSON du CV avec preview visuelle inspiree de la direction artistique des documents existants.
+
+![Documents CV preview](assets/documents-cv-preview.png)
+
+### Documents - preview lettre de motivation
+
+Edition du draft JSON de lettre avec preview separee entre poste vise, destinataire, objet et contenu.
+
+![Documents cover letter preview](assets/documents-letter-preview.png)
+
 ## Fonctionnalites
 
 - Tableau Kanban par statut: wishlist, postulees, entretiens, offres, refusees.
